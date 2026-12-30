@@ -23,10 +23,10 @@ export const EDITALIZE_HTML = `
           </p>
           <div class="hero-ctas">
             <a class="btn btn-primary" href="#preco">Quero o Pro por R$ 50</a>
-            <a class="btn btn-ghost" href="#preco">Ver o Pro — R$ 50 único</a>
+            <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
           </div>
           <div class="price-note">
-            <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Pagamento único de R$ 50</span>
+            <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Acesso liberado após a confirmação do pagamento</span>
             <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Sem mensalidade, sem renovação</span>
             <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>7 dias de garantia</span>
           </div>
@@ -113,14 +113,7 @@ export const EDITALIZE_HTML = `
       </div>
     </header>
 
-    <div class="numbers">
-      <div class="wrap numbers-grid">
-        <div><b>2.129</b><span>questões no banco</span></div>
-        <div><b>25 bancas</b><span>e 10 órgãos cobertos</span></div>
-        <div><b>5 leis</b><span>na íntegra, com grifo</span></div>
-        <div><b>60 questões</b><span>por simulado, em 3h de prova</span></div>
-      </div>
-    </div>
+    
 
     <section id="metodo">
       <div class="wrap method-grid">
