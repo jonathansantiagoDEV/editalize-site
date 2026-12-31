@@ -226,7 +226,7 @@ export const EDITALIZE_HTML = `
               <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fcd34d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Sincronização entre aparelhos e backup na nuvem</li>
               <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fcd34d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Estatísticas avançadas e offline completo</li>
             </ul>
-            <a class="btn btn-amber" href="https://bancoiq.vercel.app/">Quero o Pro por R$ 50</a>
+            <a class="btn btn-amber" href="https://pay.kiwify.com.br/nbhkYom">Quero o Pro por R$ 50</a>
           </article>
         </div>
 

@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import { EDITALIZE_HTML } from "../components/editalizeHtml";
 
 // TROQUE PELO LINK REAL DO CHECKOUT DA KIWIFY (produto de pagamento único de R$ 50)
-const KIWIFY_CHECKOUT_URL = "https://bancoiq.vercel.app/";
+const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/nbhkYom";
 
 export default function Home() {
   useEffect(() => {
@@ -98,7 +98,7 @@ export default function Home() {
     });
 
     // Aponta os botões do Pro para o checkout da Kiwify quando ele existir
-    document.querySelectorAll('a[href="https://bancoiq.vercel.app/"]').forEach((a) => {
+    document.querySelectorAll('a[href="https://pay.kiwify.com.br/nbhkYom"]').forEach((a) => {
       (a as HTMLAnchorElement).href = KIWIFY_CHECKOUT_URL;
     });
 
