@@ -8,7 +8,7 @@ export const EDITALIZE_HTML = `
           <a href="#preco">Preço</a>
           <a href="#duvidas">Dúvidas</a>
         </div>
-        <a class="btn btn-primary nav-cta" href="#preco">Quero o Pro — R$ 50</a>
+        <a class="btn btn-primary nav-cta" href="https://pay.kiwify.com.br/nbhkYom">Quero o Pro — R$ 50</a>
       </div>
     </nav>
 
@@ -22,7 +22,7 @@ export const EDITALIZE_HTML = `
             revisão e lei seca. <strong>Você estuda. O Editalize cuida do resto.</strong>
           </p>
           <div class="hero-ctas">
-            <a class="btn btn-primary" href="#preco">Quero o Pro por R$ 50</a>
+            <a class="btn btn-primary" href="https://pay.kiwify.com.br/nbhkYom">Quero o Pro por R$ 50</a>
             <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
           </div>
           <div class="price-note">
@@ -280,7 +280,7 @@ export const EDITALIZE_HTML = `
       <div class="wrap">
         <h2>A gente não pode estudar por você. Mas pode caminhar ao seu lado, todos os dias, até lá.</h2>
         <p>Garanta o Pro por R$ 50 — uma vez só — e veja sua fila de amanhã já montada.</p>
-        <a class="btn btn-amber" href="#preco">Quero o Pro por R$ 50</a>
+        <a class="btn btn-amber" href="https://pay.kiwify.com.br/nbhkYom">Quero o Pro por R$ 50</a>
         <p class="small">Editalize · Você estuda. Ele cuida do resto.</p>
       </div>
     </section>
@@ -294,7 +294,7 @@ export const EDITALIZE_HTML = `
     <div class="sticky-cta">
       <div class="sticky-in">
         <div class="sticky-price"><b>R$ 50</b><span>pagamento único · Pro</span></div>
-        <a class="btn btn-primary" href="#preco">Quero o Pro</a>
+        <a class="btn btn-primary" href="https://pay.kiwify.com.br/nbhkYom">Quero o Pro</a>
       </div>
     </div>
 
