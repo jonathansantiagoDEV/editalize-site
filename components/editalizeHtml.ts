@@ -115,6 +115,25 @@ export const EDITALIZE_HTML = `
 
     
 
+
+    <section id="video" style="padding:64px 0">
+      <div class="wrap video-grid">
+        <div>
+          <div class="sec-head" style="margin-bottom:0">
+            <h2>Assista: o Editalize em 30 segundos.</h2>
+            <p>Questões comentadas, revisões automáticas em 1, 3, 7 e 15 dias, lei seca com grifo e estatísticas — tudo no vídeo, com a voz de quem usa.</p>
+          </div>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="https://pay.kiwify.com.br/nbhkYom">Quero o Pro por R$ 50</a>
+          </div>
+          <p style="margin-top:18px;color:var(--muted);font-weight:700;font-size:15px">✓ 30 segundos &nbsp;·&nbsp; ✓ Com narração &nbsp;·&nbsp; ✓ R$ 50, pagamento único</p>
+        </div>
+        <div style="display:flex;justify-content:center">
+          <video src="/video-editalize.mp4" controls autoplay muted loop playsinline preload="metadata" style="width:min(340px,100%);aspect-ratio:9/16;border-radius:28px;border:1px solid var(--line);box-shadow:var(--shadow);background:#000;display:block"></video>
+        </div>
+      </div>
+    </section>
+
     <section id="metodo">
       <div class="wrap method-grid">
         <div>
